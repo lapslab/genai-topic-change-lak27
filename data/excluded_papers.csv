@@ -1,0 +1,4 @@
+authors,conference,title,doi,analysis,exclusion_reason
+Vytasek et al.,LAK19,Topic Development to Support Revision Feedback,10.1145/3303772.3303816,RQ1,No corresponding extracted full-text file in analytic corpus
+Davalos et al.,LAK23,Identifying Gaze Behavior Evolution via Temporal Fully-Weighted Scanpath Graphs,10.1145/3576050.3576117,RQ2,No abstract text in analytic corpus metadata
+Brezack et al.,LAK24,Student Effort and Progress Learning Analytics Data Inform Teachers’ SEL Discussions in Math Class,10.1145/3636555.3636888,RQ2,No abstract text in analytic corpus metadata

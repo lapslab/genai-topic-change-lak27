@@ -1,0 +1,29 @@
+# Do not redistribute source PDFs
+pdfs/*
+!pdfs/.gitkeep
+
+# Do not redistribute extracted full text
+output/text/*
+!output/text/.gitkeep
+
+# Upstream metadata must be obtained from the original source
+data/RQ1/merged_lak11_25.csv
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# macOS
+.DS_Store
+
+# Generated analysis outputs
+data/RQ1/*.csv
+data/RQ1/*.png
+!data/RQ1/.gitkeep
+
+data/RQ2/*.csv
+data/RQ2/figures/*.png
+!data/RQ2/.gitkeep
+!data/RQ2/figures/.gitkeep
